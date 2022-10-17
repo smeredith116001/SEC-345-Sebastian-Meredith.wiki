@@ -24,8 +24,17 @@ Notes for this screenshot
 
 This talks about Qualivtive risks which is a topic we discussed in class, This is here as a reminder of what I learned there
 
+Risk transference is not something I have picked so far so here will be a screenshot as a reminder 
+![image](https://user-images.githubusercontent.com/63372239/196253719-99572b4d-6d6d-4dc9-9619-06bea3c1682f.png)
+
+
 I like that in the second source it discusses risk types again but then talks about what you can do to avoid the risk 
 ![image](https://user-images.githubusercontent.com/63372239/196252967-9c4b8845-8f95-486b-b652-8e142740cff2.png)
+
+Notes for this:
+![image](https://user-images.githubusercontent.com/63372239/196253813-5a0e2260-5dd3-4fa5-bf20-45bdb7bca890.png)
+
+This is a really good example of the risk matrix and something to reference when looking for examples 
 
 Here is where the case and example is displayed 
 ![image](https://user-images.githubusercontent.com/63372239/196253092-02ddef0d-0e71-4ab9-8946-89999f151d74.png)
